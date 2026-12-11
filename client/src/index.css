@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 20% 97%;
+  --foreground: 222.2 84% 4.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+  --popover: 210 40% 98%;
+  --popover-foreground: 222.2 84% 4.9%;
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 222.2 84% 4.9%;
+  --radius: 0.5rem;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: hsl(var(--foreground));
+  background-color: hsl(var(--background));
+  font-synthesis: none;
+}
+
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --card: 222.2 84% 4.9%;
+  --card-foreground: 210 40% 98%;
+  --popover: 217.2 32.6% 12.5%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 210 40% 98%;
+  --primary-foreground: 222.2 47.4% 11.2%;
+  --secondary: 217.2 32.6% 17.5%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --accent: 217.2 32.6% 17.5%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217.2 32.6% 17.5%;
+  --input: 217.2 32.6% 17.5%;
+  --ring: 212.7 26.8% 83.9%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+.dark .bg-white {
+  background-color: hsl(var(--card));
+}
+
+.dark .bg-slate-50 {
+  background-color: hsl(var(--muted));
+}
+
+.dark .bg-slate-100,
+.dark .bg-indigo-50,
+.dark .bg-indigo-100 {
+  background-color: hsl(var(--secondary));
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: hsl(var(--foreground));
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: hsl(var(--muted-foreground));
+}
+
+.dark .text-indigo-700,
+.dark .text-indigo-600 {
+  color: hsl(239 84% 75%);
+}
+
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-300 {
+  border-color: hsl(var(--border));
+}
+
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: hsl(var(--border));
+}
+
+.dark [class~='hover:bg-slate-50']:hover,
+.dark [class~='hover:bg-slate-100']:hover {
+  background-color: hsl(var(--accent));
+}
+
+.dark .bg-red-50 {
+  background-color: hsl(0 45% 18%);
+}
+
+.dark .text-red-700 {
+  color: hsl(0 90% 80%);
+}
+
+.dark .bg-emerald-50 {
+  background-color: hsl(155 45% 16%);
+}
+
+.dark .text-emerald-700,
+.dark .text-emerald-800,
+.dark .text-emerald-900 {
+  color: hsl(150 65% 75%);
+}
+
+.dark .date-picker-popover .rdp-root {
+  --rdp-accent-color: hsl(239 84% 75%);
+  --rdp-accent-background-color: hsl(var(--secondary));
+}
+
+.date-picker-popover .rdp-root {
+  --rdp-accent-color: hsl(243 75% 59%);
+  --rdp-accent-background-color: hsl(226 100% 97%);
+  --rdp-day_button-border-radius: calc(var(--radius) - 2px);
+  --rdp-day_button-height: 36px;
+  --rdp-day_button-width: 36px;
+}
+
+.date-picker-popover {
+  z-index: 50;
+  isolation: isolate;
+  border: 1px solid hsl(var(--border));
+  background-color: hsl(var(--popover));
+  color: hsl(var(--popover-foreground));
+  box-shadow: 0 12px 32px rgb(15 23 42 / 0.18);
+  opacity: 1;
+}
+
+.date-picker-popover .rdp-root {
+  background-color: hsl(var(--popover));
+  color: hsl(var(--popover-foreground));
+}

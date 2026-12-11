@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { protect } from '../middleware/auth.js';
+import { listEvents, createEvent, getEvent, updateEvent, deleteEvent, publicEvent, eventRegistrations, dashboardStats, exportRegistrations } from '../controllers/eventController.js';
+import { registerParticipant } from '../controllers/registrationController.js';
+const router = Router();
+router.get('/public/:slug', publicEvent); router.post('/public/:slug/register', registerParticipant);
+router.use(protect);
+router.get('/stats', dashboardStats); router.get('/', listEvents); router.post('/', createEvent);
+router.get('/:id/export', exportRegistrations); router.get('/:id/registrations', eventRegistrations); router.get('/:id', getEvent); router.put('/:id', updateEvent); router.delete('/:id', deleteEvent);
+export default router;
