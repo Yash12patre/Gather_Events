@@ -4,8 +4,8 @@
 
 A MERN full-stack take-home assignment implementation. It includes organization signup/login, organization-scoped event management, editable landing-page sections, dynamic registration fields, free ticket categories/capacity, public event pages, participant registration, attendee search and CSV export.
 
-# Sample video Link -  https://drive.google.com/drive/folders/1BXqS-mlZFyoFRkVhZAPqaRMelFDOjYJY?usp=drive_link
-
+## Sample video Link 
+Link -  https://drive.google.com/drive/folders/1BXqS-mlZFyoFRkVhZAPqaRMelFDOjYJY?usp=drive_link
 
 
 ## Stack
